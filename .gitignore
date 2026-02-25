@@ -9,7 +9,6 @@ env/
 ENV/
 
 # Environment variables
-.env
 
 # Jupyter notebooks (may contain API keys)
 *.ipynb
@@ -18,7 +17,6 @@ ENV/
 generated_images/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -40,3 +38,9 @@ generated_image*.png
 
 # Database files (if you want to exclude)
 chroma_db/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
